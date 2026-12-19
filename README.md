@@ -1,82 +1,100 @@
-<!-- Profile Header -->
-<h1 align="center">Hi there, I'm Anant Arora </h1>
+
+<div align="center">
+
+# Anant Arora
+
+**Data Science · Machine Learning · Data Engineering**
+
+Computer Science undergraduate specializing in Data Science.
+
+*Turning raw data into reliable systems, intelligent models, and meaningful insights.*
+
+<a href="https://linkedin.com/in/anant-arora-8133b7266"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/Anant-Arora"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</div>
 
 ---
 
-## 👨‍💻 About Me  
- **Tech Enthusiast | Data Engineer | Data Analyst**  
-Computer Science student specializing in Data Science with strong interests in data engineering, machine learning, and data analytics. 
-Experienced in building data pipelines, analytics dashboards, and end-to-end data platforms involving data ingestion, validation, feature engineering, and predictive modeling. 
-Skilled in working with Python, SQL, PostgreSQL, and cloud-based tools to transform raw data into meaningful insights. Passionate about applying data-driven techniques to solve real-world problems and continuously expanding knowledge in scalable data systems and intelligent analytics solutions. 
----
+## About
 
-## 🚀 Tech Stack  
+I am a Computer Science student specializing in Data Science, interested in building data-intensive systems that bridge engineering and applied machine learning.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge![profile 1](https://github.com/user-attachments/assets/5f51b486-ffdd-44fa-b7af-822aaa88832c)
-&logo=scikit-learn&logoColor=white">
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
-  <img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white">
-</p>
+My work spans the data lifecycle: ingestion, validation, feature engineering, predictive modeling, and analytical visualization. I am particularly interested in **scalable data pipelines, natural language processing, and applied statistical learning**.
+
+My academic goal is to pursue a Master’s in Data Science and deepen my understanding of statistical modeling, machine learning, and data-driven research.
+
+## Technical expertise
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Programming** | ![Python](https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square) ![C](https://img.shields.io/badge/C-334155?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-334155?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=white) |
+| **Machine learning & OCR** | ![Scikit-learn](https://img.shields.io/badge/scikit--learn-2563EB?style=flat-square&logo=scikitlearn&logoColor=white) ![NLP](https://img.shields.io/badge/NLP-334155?style=flat-square) ![OCR](https://img.shields.io/badge/OCR-334155?style=flat-square) |
+| **Data engineering** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2563EB?style=flat-square&logo=postgresql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-334155?style=flat-square) ![Snowflake](https://img.shields.io/badge/Snowflake-334155?style=flat-square&logo=snowflake&logoColor=white) |
+| **Analytics & visualization** | ![Power BI](https://img.shields.io/badge/Power%20BI-2563EB?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-334155?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-334155?style=flat-square&logo=streamlit&logoColor=white) |
+| **Application development** | ![React](https://img.shields.io/badge/React-2563EB?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-334155?style=flat-square&logo=express&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-334155?style=flat-square&logo=firebase&logoColor=white) |
 
 ---
 
-## 💼 Experience
+## Selected work
+
+### CallGuard Sentinel — Real-time fraud detection
+
+![CyberCup 2025 Winner](https://img.shields.io/badge/CyberCup%202025-Winning%20Project-2563EB?style=flat-square)
+
+A machine learning system designed to detect potentially fraudulent phone conversations from streaming audio.
+
+- **Data processing:** Chunk-based audio processing and speech transcription using Whisper.
+- **Feature engineering:** TF-IDF representations combined with acoustic and linguistic features.
+- **Modeling:** Logistic regression for fraud classification.
+- **Application:** Python backend and React interface providing real-time alerts and explanations.
+
+**Stack:** Python · Whisper · NLP · Machine Learning · React
+
+[Watch the project demo](https://youtu.be/YU1fMJLZbEQ)
+
+### Professional experience
 
 **Eugia Pharmaceutical Limited — Internship**
 
-- Developed an end-to-end **OCR pipeline** to extract handwritten and typed pharmaceutical table data from scanned images and convert it into structured records.
-- Implemented **image preprocessing and OCR models (EasyOCR, PaddleOCR, Tesseract)** to detect table cells and recognize text with up to **95% accuracy on typed data**.
-- Built a **Streamlit interface and integrated the pipeline with Microsoft SQL Server** to automatically validate and store extracted records.
+*Document intelligence and automated data extraction*
+
+- Developed an end-to-end OCR pipeline for extracting handwritten and typed pharmaceutical table data from scanned documents into structured records.
+- Applied image preprocessing, table-cell detection, and text recognition using EasyOCR, PaddleOCR, and Tesseract, achieving **up to 95% accuracy on typed data**.
+- Built a Streamlit interface and integrated the pipeline with Microsoft SQL Server for automated validation and storage.
+
+**Stack:** Python · OCR · Streamlit · Microsoft SQL Server
+
+### Additional projects
+
+| Project | Focus | Technologies |
+| :--- | :--- | :--- |
+| **Stock Market Sentiment Analysis** | Extracting sentiment signals from market news and social media | Python, NLP, React, Express |
+| **[Apartment Rental Dashboard](https://github.com/Anant-Arora/Apartment-Rental-Dashboard)** | Exploring rental prices, housing trends, and market patterns | Power BI, Data Analytics |
+| **EKLAVYA** | Intelligent query matching for student mentorship | Express.js, Firebase, AI |
+| **[CampusConnect](https://github.com/Anant-Arora/CampusConnect)** | Campus networking and collaborative opportunities | React, Node.js, Express |
+
+<!-- Add direct repository links for Stock Market Sentiment Analysis and EKLAVYA when available. -->
 
 ---
 
-## 🔥 GitHub Streak  
+## Academic interests
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Anant-Arora&theme=radical&hide_border=true">
-</p>
+| Area | What I want to explore |
+| :--- | :--- |
+| **Applied machine learning** | Robust predictive modeling, evaluation, and interpretability |
+| **Natural language processing** | Text classification, sentiment analysis, and speech-derived features |
+| **Data engineering** | Reliable ingestion pipelines, data quality, and scalable architectures |
+| **Statistical learning** | Experimental design, uncertainty, and evidence-driven decision-making |
 
----
-
-## 📂 My Projects
-
-| Project Name | Description | Tech Stack |
-|--------------|-------------|------------|
-| [Stock Market Sentiment Analysis](https://github.com/Anant-Arora) | Analyzes real-time market sentiment using news and social media | Python, NLP, React, Express |
-| [CampusConnect](https://github.com/Anant-Arora/CampusConnect) | A campus networking platform where students can connect, collaborate, and share opportunities within their campus ecosystem | React, Node.js, Express |
-| [EKLAVYA](https://github.com/Anant-Arora) | A mentorship platform connecting students with mentors using intelligent query matching | Express.js, Firebase, AI |
-| [Apartment Rental Dashboard](https://github.com/Anant-Arora/Apartment-Rental-Dashboard) | Data analytics dashboard analyzing apartment rental trends, pricing insights, and housing market patterns | Power BI, Data Analytics |
-
----
-## 🏆 CyberCup 2025 Winning Project
-
-**CallGuard Sentinel – Real-Time Fraud Detection System**
-
-Winner project of **CyberCup 2025**, focused on detecting scam and fraudulent phone calls in real time using machine learning and audio signal analysis. The system processes live call audio in small chunks, converts speech to text using Whisper, extracts linguistic and acoustic features, and applies a trained ML model to detect potential scams instantly. A React-based frontend provides real-time alerts and explanations while the Python backend performs fraud analysis using TF-IDF vectorization, logistic regression, and multiple audio features.
- 
-🎥 Demo Video: https://youtu.be/YU1fMJLZbEQ
----
-
-## 📫 Connect With Me  
-
-<p align="center">
-  <a href="https://linkedin.com/in/anant-arora-8133b7266">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/Anant-Arora">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
+<!-- Optional: add verified certifications, publications, research projects, or relevant coursework here. -->
 
 ---
 
-⭐ **Star this repo if you like my work!** ⭐  
+<div align="center">
 
+**Build thoughtfully. Measure rigorously. Keep learning.**
+
+[Explore my repositories](https://github.com/Anant-Arora?tab=repositories) · [Connect on LinkedIn](https://linkedin.com/in/anant-arora-8133b7266)
+
+</div>
